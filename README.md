@@ -16,34 +16,35 @@ Este proyecto permite:
 - Medir el tiempo de ejecución bajo distintos escenarios.
 - Generar gráficos automáticamente de los resultados.
 
-**Algoritmos incluidos:**
+### Algoritmos incluidos
 
 - **Ordenamiento:** Bubble Sort, Quick Sort
 - **Búsqueda:** Linear Search, Binary Search
 
-**Modos de ejecución:**
+### Modos de ejecución
 
-- Experimentos individuales
+- Experimentos individuales  
 - Batch completo (varios tamaños y escenarios)
 
 ---
 
 ## 🗂 Estructura del proyecto
+
+(Estructura pendiente de documentar)
+
 ---
 
-## Requisitos
+## ⚙️ Requisitos
 
-- Java 24 (con `--enable-preview` para ciertas funciones)
-- Maven (para dependencias)
+- Java 24 (con `--enable-preview`)
+- Maven
 - IntelliJ IDEA (recomendado)
-- Librerías incluidas: [XChart](https://knowm.org/open-source/xchart/)
+- Librería: XChart
 
 ---
 
-## Cómo usar
+## ▶️ Cómo usar
 
 1. Clonar el repositorio:
-
 ```bash
-git clone https://github.com/Rodrig033/ALGORITHM_PERFORMANCE_LABORATORY.git
-cd  https://github.com/Rodrig033/ALGORITHM_PERFORMANCE_LABORATORY.git
+git clone https://github.com/danielabvg/JavaProject.git
